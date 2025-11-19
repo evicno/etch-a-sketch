@@ -1,6 +1,16 @@
-.grid {
-    height: 960px;
+.options {
     width: 960px;
+    display: flex;
+    justify-content: center;
+    margin: 20px 0px;
+}
+button {
+    padding: 10px;
+}
+
+.grid {
+    width: 960px;
+    height: 960px;
     display: flex;
     flex-wrap: wrap;
     border: solid;
