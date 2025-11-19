@@ -4,6 +4,7 @@ function createGrid(squareNumber) {
     square.classList = "square";
     square.style.width = (gridSize / squareNumber) + "px";
     square.style.height = (gridSize / squareNumber) + "px";
+    square.style.opacity = 0.1;
     grid.appendChild(square);
     }
     const squares = document.querySelectorAll(".square");
@@ -12,9 +13,12 @@ function createGrid(squareNumber) {
     let randomR = Math.floor(Math.random() * 255);
     let randomG = Math.floor(Math.random() * 255);
     let randomB = Math.floor(Math.random() * 255);
+    let newOpacity = Number(square.style.opacity) + 0.1;
+    console.log(newOpacity);
+    square.style.opacity = newOpacity;
     square.style.backgroundColor = "rgb(" + randomR + "," + randomG + "," + randomB + ")";
     square.style.borderColor = "rgb(" + randomR + "," + randomG + "," + randomB + ")";
-    
+
 
     })
 })
