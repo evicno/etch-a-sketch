@@ -10,16 +10,14 @@ function createGrid(squareNumber) {
     const squares = document.querySelectorAll(".square");
     squares.forEach((square) => {
     square.addEventListener("mouseover", () => {
-    let randomR = Math.floor(Math.random() * 255);
-    let randomG = Math.floor(Math.random() * 255);
-    let randomB = Math.floor(Math.random() * 255);
-    let newOpacity = Number(square.style.opacity) + 0.1;
-    console.log(newOpacity);
-    square.style.opacity = newOpacity;
-    square.style.backgroundColor = "rgb(" + randomR + "," + randomG + "," + randomB + ")";
-    square.style.borderColor = "rgb(" + randomR + "," + randomG + "," + randomB + ")";
-
-
+        let randomR = Math.floor(Math.random() * 255);
+        let randomG = Math.floor(Math.random() * 255);
+        let randomB = Math.floor(Math.random() * 255);
+        square.style.backgroundColor = "rgb(" + randomR + "," + randomG + "," + randomB + ")";
+        square.style.borderColor = "rgb(" + randomR + "," + randomG + "," + randomB + ")";
+        let newOpacity = Number(square.style.opacity) + 0.1;
+        console.log(newOpacity);
+        square.style.opacity = newOpacity;
     })
 })
 }
