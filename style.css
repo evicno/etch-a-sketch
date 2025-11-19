@@ -1,0 +1,10 @@
+.grid {
+    height: 960px;
+    width: 960px;
+    display: flex;
+}
+
+.square {
+    width: 60px;
+    height: 60px;
+}
