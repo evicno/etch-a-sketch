@@ -9,7 +9,13 @@ function createGrid(squareNumber) {
     const squares = document.querySelectorAll(".square");
     squares.forEach((square) => {
     square.addEventListener("mouseover", () => {
-    square.classList.add("hovered_square");
+    let randomR = Math.floor(Math.random() * 255);
+    let randomG = Math.floor(Math.random() * 255);
+    let randomB = Math.floor(Math.random() * 255);
+    square.style.backgroundColor = "rgb(" + randomR + "," + randomG + "," + randomB + ")";
+    square.style.borderColor = "rgb(" + randomR + "," + randomG + "," + randomB + ")";
+    
+
     })
 })
 }
